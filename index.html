@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SLX — Enterprise-Grade AI Systems & Automation Engineering</title>
+  
+  <!-- SEO & Machine-Scraping / AI Discovery (Explee, Google, LinkedIn) -->
+  <meta name="description" content="SLX architects, deploys, and maintains mission-critical AI automation workflows and autonomous operations for high-growth companies. n8n Self-Hosted, Multi-LLM, AI SDR, and Custom Business Engines.">
+  <meta name="keywords" content="AI automation agency, n8n engineering, autonomous systems, AI SDR, lead generation radar, AgencyOS, MedFlow, RestoFlow, multi-LLM workflows, self-hosted automation, GDPR compliant AI">
+  <meta name="author" content="Amine Sellal — SLX Engineering">
+  
+  <!-- OpenGraph / Social Sharing -->
+  <meta property="og:title" content="SLX — Enterprise-Grade AI Systems & Automation Engineering">
+  <meta property="og:description" content="Replace manual business friction with self-healing, multi-LLM automation systems. 530+ nodes in production, deployed in 14 days.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://slx-systems.com">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Structured Data JSON-LD for AI Scrapers & Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "SLX Systems & Automation Engineering",
+    "description": "Enterprise-grade AI automation architectures, multi-LLM orchestration, and autonomous workflow engines for B2B, Healthcare, Hospitality, and PropTech.",
+    "founder": {
+      "@type": "Person",
+      "name": "Amine Sellal",
+      "jobTitle": "Lead AI Automation Engineer & Systems Architect"
+    },
+    "knowsAbout": [
+      "n8n Workflow Engineering",
+      "Multi-LLM Orchestration — best model per task (Gemini 3.7 Pro, GPT-5, Claude 3.7 Sonnet)",
+      "Autonomous Sales Engines (AI SDR)",
+      "Practice Management Automation",
+      "Hospitality Voice AI",
+      "Self-Hosted GDPR-Compliant Infrastructure"
+    ],
+    "serviceType": [
+      "Custom Workflow Automation",
+      "Autonomous AI Agent Deployment",
+      "Operations Architecture Consulting",
+      "AI Pipeline Integration"
+    ],
+    "areaServed": "Global / International"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Background Grid & Subtle Ambient Glow -->
+  <div class="bg-grid-pattern"></div>
+  <div class="ambient-glow top-left"></div>
+  <div class="ambient-glow bottom-right"></div>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-box">SLX</span>
+        <span class="logo-badge">SYSTEMS</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#systems" data-i18n="nav_systems">Production Engines</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#comparison" data-i18n="nav_comparison">Why SLX</a>
+        <a href="#protocol" data-i18n="nav_protocol">14-Day Protocol</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Language Switcher -->
+        <div class="lang-switcher" id="langSwitcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <span class="lang-divider">/</span>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        </div>
+
+        <button class="btn btn-primary btn-sm open-audit-modal" data-i18n="cta_header">Book System Audit</button>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="section-container">
+        
+        <!-- Deployment Badge -->
+        <div class="status-pill animate-fade-in">
+          <span class="status-dot green"></span>
+          <span class="status-text" data-i18n="hero_status">HOSTING: LOCAL VPS (DOCKER) OR N8N CLOUD • 100% CODE OWNERSHIP</span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="hero-title animate-fade-in-up" data-i18n="hero_title">
+          Enterprise-Grade Automation &amp; <br>
+          <span class="text-gradient">Autonomous Systems Engineering.</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-subtitle animate-fade-in-up-delay" data-i18n="hero_subtitle">
+          We architect, deploy, and maintain custom n8n automation pipelines and modern web applications for fast-growing businesses. Hosted locally on your private VPS or directly on n8n Cloud — selecting the optimal AI model for each specific task.
+        </p>
+
+        <!-- CTA Buttons Group -->
+        <div class="hero-cta-group animate-fade-in-up-delay-2">
+          <button class="btn btn-primary btn-lg open-audit-modal" data-i18n="hero_cta_primary">
+            <span>Book a 30-Min Systems Audit</span>
+            <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <a href="#systems" class="btn btn-secondary btn-lg" data-i18n="hero_cta_secondary">
+            <span>Explore Live Architectures</span>
+            <svg class="icon-nodes" width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="4" cy="12" r="2" stroke="currentColor" stroke-width="1.5"/><path d="M6 4H8L10 6M6 12H8L10 10" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+
+        <!-- Technical Capabilities Bar -->
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-label" data-i18n="cap_1_title">Flexible Hosting</div>
+            <div class="metric-sub" data-i18n="cap_1_sub">Local VPS (Docker) or n8n Cloud</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label" data-i18n="cap_2_title">Full Ownership</div>
+            <div class="metric-sub" data-i18n="cap_2_sub">100% JSON &amp; Node Schemas Handover</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label" data-i18n="cap_3_title">Multi-LLM Engine</div>
+            <div class="metric-sub" data-i18n="cap_3_sub">Gemini 3.7 Pro, GPT-5, Claude 3.7</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label" data-i18n="cap_4_title">Web Development</div>
+            <div class="metric-sub" data-i18n="cap_4_sub">Web Apps with Trickle &amp; Custom UI</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SYSTEMS SHOWCASE -->
+    <section id="systems" class="systems-section">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <div class="badge-tag" data-i18n="systems_badge">PRODUCTION-READY BLUEPRINTS</div>
+          <h2 class="section-title" data-i18n="systems_title">Battle-Tested Autonomous Engines</h2>
+          <p class="section-desc" data-i18n="systems_desc">
+            Explore our pre-architected core workflow engines. Each system is custom-tailored, hardened against edge cases, and deployed directly onto your private infrastructure.
+          </p>
+        </div>
+
+        <!-- Engine Selector Tabs -->
+        <div class="engine-tabs" id="engineTabs">
+          <button class="engine-tab active" data-engine="leadgen">
+            <span class="tab-code">SYS-01</span>
+            <span class="tab-name" data-i18n="tab_leadgen_title">LeadGen Intent Radar</span>
+            <span class="tab-tag">AI SDR</span>
+          </button>
+          <button class="engine-tab" data-engine="agencyos">
+            <span class="tab-code">SYS-02</span>
+            <span class="tab-name" data-i18n="tab_agencyos_title">AgencyOS Operations</span>
+            <span class="tab-tag">Agency Ops</span>
+          </button>
+          <button class="engine-tab" data-engine="medflow">
+            <span class="tab-code">SYS-03</span>
+            <span class="tab-name" data-i18n="tab_medflow_title">MedFlow Health Engine</span>
+            <span class="tab-tag">Healthcare</span>
+          </button>
+          <button class="engine-tab" data-engine="restoflow">
+            <span class="tab-code">SYS-04</span>
+            <span class="tab-name" data-i18n="tab_restoflow_title">RestoFlow Voice &amp; Book</span>
+            <span class="tab-tag">Hospitality</span>
+          </button>
+          <button class="engine-tab" data-engine="zedprop">
+            <span class="tab-code">SYS-05</span>
+            <span class="tab-name" data-i18n="tab_zedprop_title">ZedProp Real Estate</span>
+            <span class="tab-tag">PropTech</span>
+          </button>
+        </div>
+
+        <!-- Engine Interactive Canvas Display -->
+        <div class="engine-viewer" id="engineViewer">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TIME SAVINGS ESTIMATOR -->
+    <section id="calculator" class="calculator-section">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <div class="badge-tag" data-i18n="calc_badge">TIME SAVINGS ESTIMATOR</div>
+          <h2 class="section-title" data-i18n="calc_title">How Much Time Could You Reclaim?</h2>
+          <p class="section-desc" data-i18n="calc_desc">
+            A conservative estimate of the repetitive hours your team would stop spending on manual operations — based on real deployment averages, not marketing hype.
+          </p>
+        </div>
+
+        <div class="calculator-card">
+          <div class="calc-inputs">
+            
+            <!-- Industry Select -->
+            <div class="input-group">
+              <label for="calcIndustry" data-i18n="calc_lbl_industry">Your Industry / Business Model</label>
+              <select id="calcIndustry" class="calc-select">
+                <option value="agency" data-i18n="calc_opt_agency">B2B Agency / Professional Services</option>
+                <option value="saas" data-i18n="calc_opt_saas">SaaS &amp; Tech Startups</option>
+                <option value="healthcare" data-i18n="calc_opt_healthcare">Healthcare / Medical Clinics</option>
+                <option value="hospitality" data-i18n="calc_opt_hospitality">Hospitality &amp; Restaurant Groups</option>
+                <option value="realestate" data-i18n="calc_opt_realestate">Real Estate &amp; Property Management</option>
+              </select>
+            </div>
+
+            <!-- Team Size Slider -->
+            <div class="input-group">
+              <div class="slider-header">
+                <label for="calcTeamSize" data-i18n="calc_lbl_team">Core Operational Team Size</label>
+                <span class="slider-val" id="valTeamSize">5 People</span>
+              </div>
+              <input type="range" id="calcTeamSize" min="1" max="50" value="5" class="calc-range">
+            </div>
+
+            <!-- Manual Hours Slider -->
+            <div class="input-group">
+              <div class="slider-header">
+                <label for="calcHours" data-i18n="calc_lbl_hours">Repetitive Task Hours / Person / Week</label>
+                <span class="slider-val" id="valHours">6 Hours</span>
+              </div>
+              <input type="range" id="calcHours" min="2" max="20" value="6" class="calc-range">
+              <div class="slider-hint" data-i18n="calc_hint_hours">e.g. data entry, follow-up emails, copy-paste between tools, manual reports.</div>
+            </div>
+
+          </div>
+
+          <!-- Calculation Results Display -->
+          <div class="calc-results">
+            <div class="results-header" data-i18n="calc_res_header">CONSERVATIVE ESTIMATE — 35% AUTOMATION COVERAGE</div>
+            
+            <div class="result-highlight">
+              <div class="res-big" id="resSavedHours">546 hrs/yr</div>
+              <div class="res-sub" data-i18n="calc_res_cap_sub">Estimated Hours Freed Per Year (conservative)</div>
+            </div>
+
+            <div class="results-kpi-grid">
+              <div class="kpi-box">
+                <div class="kpi-num" id="resSavedCapital">~€10,500</div>
+                <div class="kpi-txt" data-i18n="calc_kpi_hours">Equiv. Labor Cost (€19/hr avg.)</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-num" id="resPayback">&lt; 30 Days</div>
+                <div class="kpi-txt" data-i18n="calc_kpi_payback">Typical Payback Window</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-num" id="resEfficiency">+40%</div>
+                <div class="kpi-txt" data-i18n="calc_kpi_efficiency">Ops Capacity Freed</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-num">24/7</div>
+                <div class="kpi-txt" data-i18n="calc_kpi_loss">System Runs Without You</div>
+              </div>
+            </div>
+
+            <div class="calc-disclaimer" data-i18n="calc_disclaimer">Conservative projection based on 35% task-automation coverage. Results vary by workflow complexity. No guarantees implied.</div>
+
+            <button class="btn btn-primary btn-block open-audit-modal" data-i18n="calc_cta_btn">
+              <span>Get a Precise Estimate for My Business</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COMPARISON MATRIX: SLX vs OTHERS -->
+    <section id="comparison" class="comparison-section">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <div class="badge-tag" data-i18n="comp_badge">ENGINEERING BENCHMARK</div>
+          <h2 class="section-title" data-i18n="comp_title">Why High-Growth Companies Choose SLX</h2>
+          <p class="section-desc" data-i18n="comp_desc">
+            Most businesses oscillate between fragile DIY No-Code templates and overpriced software builds. SLX delivers sovereign, hardened systems engineering.
+          </p>
+        </div>
+
+        <div class="table-container">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th data-i18n="comp_th_feature">System Attribute</th>
+                <th class="col-highlight">
+                  <div class="table-brand">SLX Engineering</div>
+                  <div class="table-badge">Production Grade</div>
+                </th>
+                <th data-i18n="comp_th_nocode">DIY Zapier / Amateur Agency</th>
+                <th data-i18n="comp_th_inhouse">In-House Dev Hire</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="feat-name" data-i18n="comp_row1_title">Architecture Robustness</td>
+                <td class="col-highlight"><span class="check-icon">✓</span> <strong data-i18n="comp_row1_slx">n8n Self-Hosted, Webhooks, Exponential Retries</strong></td>
+                <td><span class="cross-icon">✗</span> <span data-i18n="comp_row1_nocode">Linear triggers, break without logs</span></td>
+                <td><span class="neutral-icon">~</span> <span data-i18n="comp_row1_inhouse">High code complexity, hard to maintain</span></td>
+              </tr>
+              <tr>
+                <td class="feat-name" data-i18n="comp_row2_title">Multi-LLM Intelligence</td>
+                <td class="col-highlight"><span class="check-icon">&#10003;</span> <strong data-i18n="comp_row2_slx">Task-optimal model selection &mdash; Gemini 3.7 Pro, GPT-5, Claude 3.7</strong></td>
+                <td><span class="cross-icon">✗</span> <span data-i18n="comp_row2_nocode">Single generic prompt or simple wrapper</span></td>
+                <td><span class="neutral-icon">~</span> <span data-i18n="comp_row2_inhouse">Takes months to benchmark & prompt tune</span></td>
+              </tr>
+              <tr>
+                <td class="feat-name" data-i18n="comp_row3_title">Data Sovereignty &amp; Privacy</td>
+                <td class="col-highlight"><span class="check-icon">✓</span> <strong data-i18n="comp_row3_slx">Local VPS (Docker) or n8n Cloud</strong></td>
+                <td><span class="cross-icon">✗</span> <span data-i18n="comp_row3_nocode">Stored across 3rd party SaaS clouds</span></td>
+                <td><span class="check-icon">✓</span> <span data-i18n="comp_row3_inhouse">Private, but costly infrastructure</span></td>
+              </tr>
+              <tr>
+                <td class="feat-name" data-i18n="comp_row4_title">Time to First Live Run</td>
+                <td class="col-highlight"><span class="check-icon">✓</span> <strong data-i18n="comp_row4_slx">&lt; 14 Days Guaranteed</strong></td>
+                <td><span class="neutral-icon">~</span> <span data-i18n="comp_row4_nocode">Quick, but constantly fails under load</span></td>
+                <td><span class="cross-icon">✗</span> <span data-i18n="comp_row4_inhouse">3 to 6 Months recruiting + ramp up</span></td>
+              </tr>
+              <tr>
+                <td class="feat-name" data-i18n="comp_row5_title">Cost Structure</td>
+                <td class="col-highlight"><span class="check-icon">✓</span> <strong data-i18n="comp_row5_slx">Fixed sprint investment, zero task-tax</strong></td>
+                <td><span class="cross-icon">✗</span> <span data-i18n="comp_row5_nocode">Exponential Zapier task billing</span></td>
+                <td><span class="cross-icon">✗</span> <span data-i18n="comp_row5_inhouse">$120k+/yr salary + benefits + overhead</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 14-DAY DEPLOYMENT PROTOCOL -->
+    <section id="protocol" class="protocol-section">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <div class="badge-tag" data-i18n="proto_badge">SYSTEMATIC EXECUTION</div>
+          <h2 class="section-title" data-i18n="proto_title">The 14-Day Deployment Protocol</h2>
+          <p class="section-desc" data-i18n="proto_desc">
+            A battle-tested engineering sprint that takes your operations from friction analysis to fully autonomous execution in two weeks.
+          </p>
+        </div>
+
+        <div class="protocol-timeline">
+          
+          <div class="protocol-step">
+            <div class="step-num">01</div>
+            <div class="step-time" data-i18n="step1_time">DAYS 01 – 03</div>
+            <h3 class="step-title" data-i18n="step1_title">Friction Audit &amp; Technical Schema</h3>
+            <p class="step-desc" data-i18n="step1_desc">
+              We dissect your existing tech stack, trace data pathways, identify highest-friction bottlenecks, and map the complete node-level architectural diagram.
+            </p>
+            <div class="step-deliverable">
+              <span class="deliv-tag" data-i18n="step1_deliv">Deliverable: System Architecture Spec &amp; Data Contract</span>
+            </div>
+          </div>
+
+          <div class="protocol-step">
+            <div class="step-num">02</div>
+            <div class="step-time" data-i18n="step2_time">DAYS 04 – 08</div>
+            <h3 class="step-title" data-i18n="step2_title">Engine Build &amp; Multi-LLM Orchestration</h3>
+            <p class="step-desc" data-i18n="step2_desc">
+              We construct your custom n8n workflows, configure API webhooks, integrate the most effective reasoning model for each task (Gemini 3.7 Pro, GPT-5, or Claude 3.7 Sonnet), and connect your CRMs and databases.
+            </p>
+            <div class="step-deliverable">
+              <span class="deliv-tag" data-i18n="step2_deliv">Deliverable: Functional Staging Pipeline with Test Payloads</span>
+            </div>
+          </div>
+
+          <div class="protocol-step">
+            <div class="step-num">03</div>
+            <div class="step-time" data-i18n="step3_time">DAYS 09 – 11</div>
+            <h3 class="step-title" data-i18n="step3_title">Edge-Case Hardening &amp; Self-Healing</h3>
+            <p class="step-desc" data-i18n="step3_desc">
+              We perform rigorous chaos testing: simulating API downtime, malformed payloads, rate-limit spikes, and setting up automated Slack / Discord health alerts.
+            </p>
+            <div class="step-deliverable">
+              <span class="deliv-tag" data-i18n="step3_deliv">Deliverable: 99.8% SLA Hardened Failover Protocols</span>
+            </div>
+          </div>
+
+          <div class="protocol-step">
+            <div class="step-num">04</div>
+            <div class="step-time" data-i18n="step4_time">DAYS 12 – 14</div>
+            <h3 class="step-title" data-i18n="step4_title">Production Cutover &amp; Team Handover</h3>
+            <p class="step-desc" data-i18n="step4_desc">
+              Live deployment to your private server infrastructure. Video walkthroughs, documentation schemas, and interactive handover session with your key team members.
+            </p>
+            <div class="step-deliverable">
+              <span class="deliv-tag" data-i18n="step4_deliv">Deliverable: Full Code Ownership &amp; Operational Autonomy</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTEGRATION ECOSYSTEM -->
+    <section class="stack-section">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="badge-tag" data-i18n="stack_badge">ENTERPRISE CONNECTIVITY</div>
+          <h2 class="section-title" data-i18n="stack_title">Universal Stack Compatibility</h2>
+          <p class="section-desc" data-i18n="stack_desc">
+            We integrate natively with your existing tooling ecosystem without disrupting ongoing operations.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-pill"><span class="pill-dot"></span> Local VPS (Docker)</div>
+          <div class="stack-pill"><span class="pill-dot"></span> n8n Cloud</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Trickle Web Apps</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Gemini 3.7 Pro</div>
+          <div class="stack-pill"><span class="pill-dot"></span> GPT-5 (Latest)</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Claude 3.7 Sonnet</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Vapi.ai Voice Engine</div>
+          <div class="stack-pill"><span class="pill-dot"></span> WhatsApp Cloud API</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Stripe Billing</div>
+          <div class="stack-pill"><span class="pill-dot"></span> DocuSign API</div>
+          <div class="stack-pill"><span class="pill-dot"></span> PostgreSQL &amp; Supabase</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Airtable Enterprise</div>
+          <div class="stack-pill"><span class="pill-dot"></span> HubSpot &amp; Salesforce</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Apollo.io API</div>
+          <div class="stack-pill"><span class="pill-dot"></span> Twilio SMS / Voice</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="pricing-section">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <div class="badge-tag" data-i18n="pricing_badge">TRANSPARENT PRICING</div>
+          <h2 class="section-title" data-i18n="pricing_title">Simple, Competitive Rates</h2>
+          <p class="section-desc" data-i18n="pricing_desc">
+            No retainers forced upfront. No opaque agency margins. You pay for a defined scope of work — and you own everything when it's done.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- Tier 1: Flow Sprint -->
+          <div class="pricing-card">
+            <div class="pricing-tier" data-i18n="tier1_name">Flow Sprint</div>
+            <div class="pricing-price"><span class="price-currency">€</span>149</div>
+            <div class="pricing-cycle" data-i18n="tier1_cycle">one-time · delivered in 5–7 days</div>
+            <div class="pricing-desc" data-i18n="tier1_desc">A single, focused automation flow for one specific repetitive task.</div>
+            <ul class="pricing-features">
+              <li data-i18n="tier1_f1">1 trigger → action chain (up to 20 nodes)</li>
+              <li data-i18n="tier1_f2">1 API integration (Notion, Airtable, Gmail, etc.)</li>
+              <li data-i18n="tier1_f3">Error handling &amp; basic alerting</li>
+              <li data-i18n="tier1_f4">Full JSON schema handover</li>
+              <li data-i18n="tier1_f5">1 revision round</li>
+            </ul>
+            <button class="btn btn-secondary btn-block open-audit-modal" data-i18n="tier_cta">Start with Flow Sprint</button>
+          </div>
+
+          <!-- Tier 2: System Build (Most Popular) -->
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-popular" data-i18n="tier2_popular">MOST REQUESTED</div>
+            <div class="pricing-tier" data-i18n="tier2_name">System Build</div>
+            <div class="pricing-price"><span class="price-currency">€</span>490</div>
+            <div class="pricing-cycle" data-i18n="tier2_cycle">one-time · delivered in 10–14 days</div>
+            <div class="pricing-desc" data-i18n="tier2_desc">A full custom automation engine for one complete business process or vertical.</div>
+            <ul class="pricing-features">
+              <li data-i18n="tier2_f1">Complete workflow engine (up to 60 nodes)</li>
+              <li data-i18n="tier2_f2">Multi-step logic with AI integration (LLM)</li>
+              <li data-i18n="tier2_f3">Up to 4 API integrations</li>
+              <li data-i18n="tier2_f4">Self-healing error loops &amp; dead-letter queues</li>
+              <li data-i18n="tier2_f5">30-min video walkthrough handover</li>
+              <li data-i18n="tier2_f6">2 revision rounds</li>
+            </ul>
+            <button class="btn btn-primary btn-block open-audit-modal" data-i18n="tier_cta_featured">Get System Build</button>
+          </div>
+
+          <!-- Tier 3: Full Stack Engine -->
+          <div class="pricing-card">
+            <div class="pricing-tier" data-i18n="tier3_name">Full Stack Engine</div>
+            <div class="pricing-price"><span class="price-currency">€</span>1,490</div>
+            <div class="pricing-cycle" data-i18n="tier3_cycle">one-time · custom timeline</div>
+            <div class="pricing-desc" data-i18n="tier3_desc">A production-grade multi-module system like the architectures showcased above.</div>
+            <ul class="pricing-features">
+              <li data-i18n="tier3_f1">100+ node multi-module architecture</li>
+              <li data-i18n="tier3_f2">Multi-LLM orchestration &mdash; best model per task</li>
+              <li data-i18n="tier3_f3">Unlimited API integrations</li>
+              <li data-i18n="tier3_f4">Human-in-the-loop approval flows</li>
+              <li data-i18n="tier3_f5">Full production deployment &amp; monitoring</li>
+              <li data-i18n="tier3_f6">30-day post-launch support window</li>
+            </ul>
+            <button class="btn btn-secondary btn-block open-audit-modal" data-i18n="tier_cta">Discuss Full Engine</button>
+          </div>
+
+        </div>
+
+        <!-- Custom Build Banner -->
+        <div class="custom-build-banner">
+          <div class="custom-build-icon">⚙</div>
+          <div class="custom-build-content">
+            <h3 class="custom-build-title" data-i18n="custom_title">Need something specific to your business?</h3>
+            <p class="custom-build-desc" data-i18n="custom_desc">
+              Every business has a unique operational structure. If none of the above fits, we scope a custom architecture from scratch — exactly around your workflows, your data sources, and your team's way of working. No predefined templates, no forced fit.
+            </p>
+          </div>
+          <button class="btn btn-primary open-audit-modal" data-i18n="custom_cta">Tell Me What You Need</button>
+        </div>
+
+        <!-- Maintenance Note -->
+        <div class="pricing-footnote" data-i18n="pricing_footnote">
+          Optional ongoing maintenance retainer available from <strong>€149/month</strong> — monitoring, updates, and priority iteration support.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT / ENGINEER SECTION -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+
+        <div class="about-card">
+          <div class="about-left">
+            <div class="about-avatar">
+              <span class="avatar-initials">SLX</span>
+              <span class="avatar-status-dot"></span>
+            </div>
+          </div>
+          <div class="about-right">
+            <div class="badge-tag" data-i18n="about_badge">ENGINEERING &amp; ARCHITECTURE</div>
+            <h2 class="about-name" data-i18n="about_name">Systems, Web &amp; Automation Engineer</h2>
+            <p class="about-bio" data-i18n="about_bio">
+              Engineering background in computer systems, web development, and applied automation. Specialized in building autonomous n8n workflow engines (hosted locally on your VPS or directly on n8n Cloud) and custom web applications (using platforms like Trickle and modern web stacks) that connect cutting-edge AI models to real business operations. I work directly with clients — no account managers, no middlemen.
+            </p>
+            <div class="about-stack">
+              <div class="about-stack-item"><span class="stack-label">Core</span> n8n · Python · REST APIs · Web Development</div>
+              <div class="about-stack-item"><span class="stack-label">AI</span> Gemini 3.7 Pro · GPT-5 (Latest) · Claude 3.7 · Ollama</div>
+              <div class="about-stack-item"><span class="stack-label">Stack</span> Web Apps (Trickle, Custom UI) · Local VPS (Docker) · n8n Cloud</div>
+            </div>
+            <div class="about-links">
+              <a href="https://github.com/aminesellal" target="_blank" rel="noopener" class="about-gh-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://wa.link/w4lc9i" target="_blank" rel="noopener" class="about-gh-link" style="border-color: rgba(16, 185, 129, 0.3); color: var(--accent-emerald);">
+                <span>WhatsApp Direct</span>
+              </a>
+              <a href="mailto:contact@slx-systems.com" class="about-email-link">contact@slx-systems.com</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="faq-section">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <div class="badge-tag" data-i18n="faq_badge">CLEAR ANSWERS</div>
+          <h2 class="section-title" data-i18n="faq_title">Frequently Answered Questions</h2>
+        </div>
+
+        <div class="faq-accordion">
+          
+          <div class="faq-item">
+            <button class="faq-question">
+              <span data-i18n="faq_q1">Why n8n self-hosted instead of Make or Zapier?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a1">
+                Zapier and Make charge per task, meaning your monthly software bill explodes as your business grows. Furthermore, standard SaaS tools store your sensitive customer data on third-party servers. With self-hosted n8n, you own 100% of your infrastructure, enjoy zero task charges, and comply strictly with European GDPR and US HIPAA regulations.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span data-i18n="faq_q2">What is the difference between a simple AI chatbot and an SLX Autonomous System?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a2">
+                A simple chatbot only generates conversational text. An SLX Autonomous System executes real-world business actions: it validates credentials, pulls live records from databases, scores lead intent using multi-LLM reasoning, generates and sends legal contracts via DocuSign, triggers payment webhooks, and updates your CRM automatically.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span data-i18n="faq_q3">Do we own the workflows after the 14-day deployment?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a3">
+                Yes, 100%. All JSON schemas, custom node code, webhook endpoints, and documentation are handed over directly to you. You are never locked into proprietary subscription cages.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span data-i18n="faq_q4">How do you handle maintenance and edge-case errors?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a4">
+                Every workflow includes built-in dead-letter queues, automated retry loops, and direct Slack / Email alert triggers for malformed payloads. We also provide dedicated SLA ongoing retainer support for continuous optimization and monitoring.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA CONVERSION BANNER -->
+    <section class="final-cta-section">
+      <div class="section-container">
+        <div class="cta-box">
+          <div class="cta-badge" data-i18n="final_badge">LIMITED CLIENT INTAKE</div>
+          <h2 class="cta-title" data-i18n="final_title">Ready to Eliminate Operational Drag?</h2>
+          <p class="cta-desc" data-i18n="final_desc">
+            Book a 30-minute technical discovery audit with Amine Sellal. We will analyze your workflows and map an actionable automation blueprint for your business.
+          </p>
+          <div class="cta-actions">
+            <button class="btn btn-primary btn-lg open-audit-modal" data-i18n="final_cta_btn">
+              <span>Schedule 30-Min Systems Audit</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="cta-guarantee" data-i18n="final_guarantee">
+            Strictly confidential &mdash; Zero sales fluff &mdash; Direct engineering
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="section-container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo">
+          <span class="logo-box">SLX</span>
+          <span class="logo-badge">SYSTEMS</span>
+        </a>
+        <p class="footer-tagline" data-i18n="footer_tagline">
+          Enterprise Systems &amp; Autonomous Automation Engineering.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-heading" data-i18n="footer_h_systems">Engines</div>
+          <a href="#systems" data-engine-click="leadgen">LeadGen Radar</a>
+          <a href="#systems" data-engine-click="agencyos">AgencyOS</a>
+          <a href="#systems" data-engine-click="medflow">MedFlow</a>
+          <a href="#systems" data-engine-click="restoflow">RestoFlow</a>
+          <a href="#systems" data-engine-click="zedprop">ZedProp</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-heading" data-i18n="footer_h_company">Company</div>
+          <a href="#comparison" data-i18n="nav_comparison">Why SLX</a>
+          <a href="#protocol" data-i18n="nav_protocol">14-Day Protocol</a>
+          <a href="#calculator" data-i18n="nav_calculator">ROI Simulator</a>
+          <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-heading" data-i18n="footer_h_connect">Connect</div>
+          <a href="https://github.com/aminesellal" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:contact@slx-systems.com">contact@slx-systems.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="section-container bottom-bar">
+        <div class="copy-text">© 2026 SLX Systems Engineering. Lead Architect: Amine Sellal. All rights reserved.</div>
+        <div class="status-live">
+          <span class="status-dot green"></span>
+          <span data-i18n="footer_sys_live">Systems Operational Worldwide</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AUDIT QUALIFICATION & BOOKING MODAL -->
+  <div class="modal-backdrop" id="auditModal" role="dialog" aria-modal="true">
+    <div class="modal-container">
+      <button class="modal-close" id="closeAuditModal" aria-label="Close modal">&times;</button>
+      
+      <div class="modal-header">
+        <div class="badge-tag" data-i18n="modal_badge">30-MIN TECHNICAL AUDIT</div>
+        <h3 class="modal-title" data-i18n="modal_title">Request Systems Architecture Audit</h3>
+        <p class="modal-desc" data-i18n="modal_desc">
+          Tell us about your current bottlenecks. We prepare a live schema breakdown specifically for your business model prior to our call.
+        </p>
+      </div>
+
+      <form id="auditForm" class="audit-form">
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="leadName" data-i18n="modal_lbl_name">Full Name *</label>
+            <input type="text" id="leadName" required placeholder="Amine Sellal" class="form-input">
+          </div>
+          <div class="form-group">
+            <label for="leadEmail" data-i18n="modal_lbl_email">Work Email *</label>
+            <input type="email" id="leadEmail" required placeholder="name@company.com" class="form-input">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="leadCompany" data-i18n="modal_lbl_company">Company / Website *</label>
+            <input type="text" id="leadCompany" required placeholder="company.com" class="form-input">
+          </div>
+          <div class="form-group">
+            <label for="leadTarget" data-i18n="modal_lbl_target">Target Area for Automation *</label>
+            <select id="leadTarget" required class="form-input form-select">
+              <option value="leadgen" data-i18n="modal_opt_leadgen">Sales &amp; Outbound AI SDR (LeadGen)</option>
+              <option value="agencyos" data-i18n="modal_opt_agencyos">Client Onboarding &amp; Operations (AgencyOS)</option>
+              <option value="healthcare" data-i18n="modal_opt_healthcare">Healthcare / Practice Ops (MedFlow)</option>
+              <option value="hospitality" data-i18n="modal_opt_hospitality">Voice AI &amp; Reservations (RestoFlow)</option>
+              <option value="proptech" data-i18n="modal_opt_proptech">Property Management &amp; Real Estate (ZedProp)</option>
+              <option value="custom" data-i18n="modal_opt_custom">Custom Complex n8n Architecture</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="leadDetails" data-i18n="modal_lbl_details">Current Biggest Operational Friction (Optional)</label>
+          <textarea id="leadDetails" rows="3" placeholder="e.g. We spend 15h/week manually scraping, enriching and emailing prospects..." class="form-input"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-block">
+            <span data-i18n="modal_submit_btn">Confirm &amp; Pick Call Slot</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </form>
+
+      <!-- Success State -->
+      <div id="modalSuccess" class="modal-success hidden">
+        <div class="success-icon">&#10003;</div>
+        <h4 data-i18n="modal_success_title">Audit Request Received!</h4>
+        <p data-i18n="modal_success_desc">
+          Your technical profile is logged. You can pick your preferred 30-min call slot directly on Cal.com, or reach out immediately on WhatsApp.
+        </p>
+        <div class="modal-success-actions" style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
+          <a href="https://cal.com/amine-sellal-hlufcq/30min" target="_blank" rel="noopener" class="btn btn-primary btn-block" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+            <span>Pick Call Slot on Cal.com</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="https://wa.link/w4lc9i" target="_blank" rel="noopener" class="btn btn-secondary btn-block" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+            <span>Contact Directly via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+</html>
